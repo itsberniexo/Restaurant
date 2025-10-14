@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Web Dev Journey</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #fff8f3;
+      color: #333;
+    }
+
+    nav {
+      background-color: #f6a47a;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+    }
+
+    nav h1 {
+      color: #fff;
+      margin: 0;
+      font-size: 28px;
+      letter-spacing: 1px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #fff;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    .hero {
+      position: relative;
+      height: 80vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+    }
+
+    .hero h2 {
+      font-size: 50px;
+      margin: 0;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.6);
+    }
+
+    .hero p {
+      font-size: 20px;
+      margin-top: 10px;
+      max-width: 600px;
+    }
+
+    section {
+      padding: 60px 15%;
+    }
+
+    section h2 {
+      text-align: center;
+      color: #6B3E2E;
+      margin-bottom: 30px;
+      font-size: 36px;
+    }
+
+    .about p {
+      font-size: 18px;
+      line-height: 1.7;
+      text-align: justify;
+    }
+
+    .projects {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .project {
+      background-color: #fbe3d3;
+      padding: 20px;
+      border-radius: 10px;
+      width: 30%;
+      min-width: 250px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+
+    .project h3 {
+      margin-top: 0;
+      color: #6B3E2E;
+    }
+
+    .project p {
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    .contact form {
+      display: flex;
+      flex-direction: column;
+      max-width: 500px;
+      margin: 0 auto;
+    }
+
+    .contact input, .contact textarea {
+      margin-bottom: 15px;
+      padding: 10px;
+      font-size: 16px;
+      border: 2px solid #f6a47a;
+      border-radius: 5px;
+    }
+
+    .contact button {
+      padding: 12px;
+      background-color: #f6a47a;
+      color: white;
+      font-size: 18px;
+      border: none;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    footer {
+      text-align: center;
+      background-color: #6B3E2E;
+      color: #fff;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <h1>DevJourney</h1>
+    <div>
+      <a href="#home">Home</a>
+      <a href="#about me">About Me</a>
+      <a href="#service">Service</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div>
+      <h2>Welcome</h2>
+    </div>
+  </header>
+
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>
+      Hello. I’m a beginner web developer who’s just starting to explore the world of coding. 
+      A few weeks ago, I wrote my very first HTML tag, and that small step quickly grew into a real passion for building things on the web.
+      <br><br>
+      I created this site to document my journey and the exciting discoveries I make along the way. 
+      I have already built one website and I’m constantly learning and improving every single day.
+      <br><br>
+      My goal is to grow from a nervous and curious beginner into a confident developer who can create websites that are useful, creative, and meaningful. This is only the beginning of my journey and I’m excited to see how far I can go.
+    </p>
+  </section>
+
+  <section id="projects">
+    <h2>My Projects</h2>
+    <div class="projects">
+      <div class="project">
+        <h3> Portfolio Site</h3>
+        <p>My first ever project was a simple website built with HTML and CSS about a restaurant</p>
+      </div>
+      <div class="project">
+        <h3> CSS </h3>
+        <p>A small project where I tried to create a contact form and a visible map.</p>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <p>
+      For my services kindly fill out the form and contact me.
+    </p>
+    <form>
+      <form>
+            <input type="text" placeholder="Clients Name">
+            <input type="email" placeholder=" Email">
+            <textarea>Type your message here</textarea>>
+            <button>Submit</button>
+        </div>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Mel_Dev</p>
+  </footer>
+
+</body>
+</html>
